@@ -76,6 +76,7 @@ The repository is structured as follows:
 - `src/client/client.py`: Client to interact with the agent service
 - `src/streamlit_app.py`: Streamlit app providing a chat interface
 - `tests/`: Unit and integration tests
+- [`docs/Health_Check.md`](docs/Health_Check.md)：说明服务健康检查接口及其返回结果
 
 ## Setup and Usage
 
